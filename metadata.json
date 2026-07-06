@@ -1,0 +1,8 @@
+{
+  "name": "SRT Khmer Translator",
+  "description": "A powerful tool to translate subtitle files (.srt) from any language into Khmer while preserving timing and format using Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"],
+  "C7": [],
+  "aq": []
+}
